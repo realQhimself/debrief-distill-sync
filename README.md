@@ -1,4 +1,4 @@
-# Claude Code Skills: Debrief → Distill → Sync
+# rQ · Debrief Distill Sync
 
 Three slash commands for Claude Code that form a learning and coordination loop.
 
